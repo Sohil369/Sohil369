@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hi there Earthling 👋
+
+I am Sohil Choudhary,a computer nerd who spends time on learning more and more crazy stuffs abouts computer.
+
+- 🔭 I’m currently working on Stock Sentiment Analysis project.
+- 🌱 I’m currently learning DSA and Cybersecurity.
+- 🤔 I’m looking for help with Cybersecurity
+- 💬 Ask me about Python and Puzzles
+- 📫 How to reach me: choudharisohil357@gmail.com
+- ⚡ Fun fact: I beat Sekiro: Shadow die twice in 48hrs.
 
 <!--
 **Sohil369/Sohil369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
