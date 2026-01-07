@@ -1,6 +1,6 @@
 ## Hi there Earthling 👋
 
-I am Sohil Choudhary,a computer nerd who spends time on learning more and more crazy stuffs abouts computer.
+I am Sohil Choudhary,a computer nerd who spends time on learning more and more crazy stuffs about computer.
 
 - 🔭 I’m currently working on Stock Sentiment Analysis project.
 - 🌱 I’m currently learning DSA and Cybersecurity.
